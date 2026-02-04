@@ -54,11 +54,3 @@ app/
 ## Documentation
 - Product brief: `docs/PRODUCT_BRIEF.md`
 - Implementation plan: `docs/IMPLEMENTATION_PLAN.md`
-
-## Development
-1. Install Android Studio and the Android SDK (API 34).
-2. Open the project and let Gradle sync dependencies.
-3. Run the `app` configuration on an emulator or device.
-
-## Contributing
-Open an issue with ideas or feedback.
