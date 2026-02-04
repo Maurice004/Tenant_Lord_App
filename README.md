@@ -54,6 +54,3 @@ app/
 ## Documentation
 - Product brief: `docs/PRODUCT_BRIEF.md`
 - Implementation plan: `docs/IMPLEMENTATION_PLAN.md`
-
-## Contributing
-Open an issue with ideas or feedback.
